@@ -1,0 +1,8 @@
+{
+  "from": "dispatch@ironhorse.example",
+  "subject": "BOL for NW-10424",
+  "received_at": "2026-12-14T16:15:00-06:00",
+  "attachments": [
+    "NW-10424-bol.pdf"
+  ]
+}

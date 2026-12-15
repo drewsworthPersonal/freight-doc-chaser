@@ -1,0 +1,8 @@
+{
+  "from": "dispatch@ironhorse.example",
+  "subject": "Invoice NW-10421",
+  "received_at": "2026-12-12T11:15:00-06:00",
+  "attachments": [
+    "NW-10421-invoice-1.pdf"
+  ]
+}

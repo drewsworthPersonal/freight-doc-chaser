@@ -1,0 +1,8 @@
+{
+  "from": "billing@bluewater.example",
+  "subject": "BOL for NW-10422",
+  "received_at": "2026-12-10T16:15:00-06:00",
+  "attachments": [
+    "NW-10422-bol.pdf"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "from": "ops@redmesa.example",
+  "subject": "Invoice NW-10426",
+  "received_at": "2026-12-13T11:15:00-06:00",
+  "attachments": [
+    "NW-10426-invoice-2.pdf"
+  ]
+}

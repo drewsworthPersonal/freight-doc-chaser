@@ -1,0 +1,8 @@
+{
+  "from": "ops@redmesa.example",
+  "subject": "POD NW-10426",
+  "received_at": "2026-12-11T10:15:00-06:00",
+  "attachments": [
+    "NW-10426-pod.pdf"
+  ]
+}

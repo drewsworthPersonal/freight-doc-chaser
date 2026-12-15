@@ -1,0 +1,8 @@
+{
+  "from": "loads@northwind.example",
+  "subject": "Rate con NW-10421",
+  "received_at": "2026-12-08T14:15:00-06:00",
+  "attachments": [
+    "NW-10421-ratecon.pdf"
+  ]
+}
